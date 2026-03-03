@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roshan Khayal Dawakhana & Hijama Center</title>
+    <meta name="description"
+        content="Professional and Government Approved Hijama Therapist at Roshan Khayal Dawakhana. Modern hijama therapy and traditional healing.">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:wght@600&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="logo.svg" alt="Roshan Khayal Logo" class="logo-img">
+                <span class="logo-text">Roshan Khayal Dawakhana & Hijama Center</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact" class="btn btn-primary">Book Now</a></li>
+            </ul>
+            <div class="mobile-toggle" id="mobile-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-text-box">
+                <p class="subtitle fade-in-up">Welcome to your path of healing</p>
+                <h1 class="fade-in-up delay-1">Roshan Khayal Dawakhana <br>& Hijama Center</h1>
+                <p class="fade-in-up delay-2">We provide professional, government-approved Hijama therapy and
+                    traditional healing services to restore your natural balance and vitality.</p>
+                <div class="hero-buttons fade-in-up delay-3">
+                    <a href="#contact" class="btn btn-primary btn-large">Schedule Appointment</a>
+                    <a href="#about" class="btn btn-outline btn-large">Learn More</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container row">
+            <div class="about-image col slide-in-left">
+                <div class="glass-card image-wrapper">
+                    <img src="professional_cupping.png" alt="Professional Hijama Cupping Therapy" class="about-img">
+                    <div class="badge">
+                        <i class="fa-solid fa-certificate"></i>
+                        <span>Govt. Approved</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-content col slide-in-right">
+                <h2 class="section-title">About Our Center</h2>
+                <h3 class="section-heading">Professional Hijama Therapy Guided by Experience</h3>
+                <p>Welcome to <strong>Roshan Khayal Dawakhana And Hijama Center</strong>. Our foundation is built on
+                    trust, deep clinical knowledge, and a passion for holistic health.</p>
+                <p>As a <strong>Government Approved Professional Hijama Therapist</strong>, our priority is to provide
+                    safe, clean, and highly effective cupping therapy. We combine ancient wisdom with modern sterile
+                    practices to ensure the very best for our patients.</p>
+
+                <ul class="feature-list">
+                    <li><i class="fa-solid fa-check-circle"></i> Certified & Government Approved</li>
+                    <li><i class="fa-solid fa-check-circle"></i> 100% Sterile & Disposable Equipment</li>
+                    <li><i class="fa-solid fa-check-circle"></i> Personalized Treatment Plans</li>
+                    <li><i class="fa-solid fa-check-circle"></i> Modern & Comforting Environment</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section bg-light" id="services">
+        <div class="container text-center text-center">
+            <h2 class="section-title">Our Expertise</h2>
+            <h3 class="section-heading">Healing Services We Offer</h3>
+
+            <div class="grid services-grid">
+                <!-- Service 1 -->
+                <div class="service-card hover-up">
+                    <div class="service-icon"><i class="fa-solid fa-droplet"></i></div>
+                    <h4>Wet Cupping (Hijama)</h4>
+                    <p>Traditional blood-letting therapy to remove toxins, improve circulation, and treat chronic pain
+                        and conditions.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card hover-up">
+                    <div class="service-icon"><i class="fa-solid fa-wind"></i></div>
+                    <h4>Dry & Fire Cupping</h4>
+                    <p>Designed to relax stiff muscles, relieve back and neck pain, and promote deep tissue healing
+                        without incisions.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card hover-up">
+                    <div class="service-icon"><i class="fa-solid fa-mortar-pestle"></i></div>
+                    <h4>Herbal Medicine</h4>
+                    <p>Natural remedies and alternative medicine carefully prescribed to complement your therapy and
+                        boost immunity.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action (Contact/Booking) -->
+    <section class="cta section" id="contact">
+        <div class="container">
+            <div class="cta-box glassmorphism">
+                <div class="cta-text">
+                    <h2>Ready to start your healing journey?</h2>
+                    <p>Book your session today and experience the numerous physical and mental benefits of professional
+                        Hijama therapy.</p>
+                </div>
+                <div class="cta-action">
+                    <form class="booking-form"
+                        onsubmit="event.preventDefault(); document.getElementById('booking-success').style.display='block'; this.reset();">
+                        <input type="text" placeholder="Full Name" required>
+                        <input type="tel" placeholder="Phone Number" required>
+
+                        <div class="form-row">
+                            <select required>
+                                <option value="" disabled selected>Select Service</option>
+                                <option value="wet">Wet Cupping (Hijama)</option>
+                                <option value="dry">Dry & Fire Cupping</option>
+                                <option value="herbal">Herbal Medicine Consultation</option>
+                            </select>
+                            <input type="date" required>
+                        </div>
+
+                        <select required>
+                            <option value="" disabled selected>Preferred Time</option>
+                            <option value="morning">Morning (7:00 AM - 12:00 PM)</option>
+                            <option value="afternoon">Afternoon (12:00 PM - 5:00 PM)</option>
+                            <option value="evening">Evening (5:00 PM - 12:00 AM)</option>
+                        </select>
+
+                        <textarea placeholder="Any medical conditions or notes? (Optional)"></textarea>
+
+                        <button type="submit" class="btn btn-primary btn-block">Confirm Booking</button>
+                        <p id="booking-success"
+                            style="display: none; color: #4ade80; margin-top: 10px; font-weight: 600; text-align: center;">
+                            Booking request received! We will contact you shortly.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <a href="#" class="logo footer-logo">
+                    <img src="logo.svg" alt="Roshan Khayal Logo" class="logo-img">
+                    <span class="logo-text">Roshan Khayal Dawakhana & Hijama Center</span>
+                </a>
+                <p>Your trusted, government-approved center for professional Hijama and alternative medicine.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <p><i class="fa-solid fa-phone"></i> <a href="tel:03215113532" class="contact-link">0321 5113532</a></p>
+                <p><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me/923215113532" target="_blank"
+                        class="contact-link">WhatsApp Us</a></p>
+                <p><i class="fa-solid fa-envelope"></i> <a href="mailto:hakimarslan54@gmail.com"
+                        class="contact-link">hakimarslan54@gmail.com</a></p>
+                <p><i class="fa-solid fa-location-dot"></i> Jallo More, Minhala Road, Lahore (Near Kids Ravian Academy)
+                </p>
+            </div>
+            <div class="footer-col">
+                <h4>Working Hours</h4>
+                <p><i class="fa-solid fa-calendar-check"></i> Available All 7 Days</p>
+                <p><i class="fa-regular fa-clock"></i> 7:00 AM - 12:00 AM (Midnight)</p>
+                <p style="color: var(--secondary-color); font-weight: 600; margin-top: 5px;">Always Ready to Serve</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Roshan Khayal Dawakhana & Hijama Center. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/923215113532" class="whatsapp-float pulse-effect" target="_blank" title="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
